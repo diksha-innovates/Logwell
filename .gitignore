@@ -1,0 +1,14 @@
+build/
+*.o
+*.obj
+*.out
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Demo-generated data
+demo_run/
+data/
+consumer_offsets/
+*.log
